@@ -1,0 +1,37 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Width="400"
+        Height="220"
+        x:Class="UI.Avalonia.Login"
+        Title="Login">
+
+    <StackPanel Margin="10">
+
+        <!-- Grid with labels and fields -->
+        <Grid Height="90">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="150"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Grid.Column="0" Text="Username:"/>
+            <TextBox Grid.Row="0" Grid.Column="1" Width="200"/>
+
+            <TextBlock  Grid.Row="1"  Grid.Column="0" Text="Password:"/>
+            <TextBox Grid.Row="1" Grid.Column="1" PasswordChar="*" Width="200"/>
+        </Grid>
+
+        <!-- Buttons -->
+        <StackPanel Orientation="Horizontal" Height="40">
+            <Button Content="Login" Margin="0 0 10 0"/>
+            <Button Content="Register"/>
+        </StackPanel>
+
+        <!-- Error message -->
+        <TextBlock Text="" Foreground="Red"/>
+    </StackPanel>
+</Window>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="UI.Avalonia/App.axaml" value="UI.Avalonia/UI.Avalonia.csproj" />
+        <entry key="UI.Avalonia/IngredientsManagement.axaml" value="UI.Avalonia/UI.Avalonia.csproj" />
+        <entry key="UI.Avalonia/Login.axaml" value="UI.Avalonia/UI.Avalonia.csproj" />
+      </map>
+    </option>
+  </component>
+</project>
