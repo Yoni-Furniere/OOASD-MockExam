@@ -27,7 +27,7 @@
 
         <!-- Buttons -->
         <StackPanel Orientation="Horizontal" Height="40">
-            <Button Content="Login" Margin="0 0 10 0"/>
+            <Button Click="LoginUser" Content="Login" Margin="0 0 10 0"/>
             <Button Content="Register"/>
         </StackPanel>
 
