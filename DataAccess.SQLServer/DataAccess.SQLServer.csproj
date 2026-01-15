@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\DataAccess.Network\DataAccess.Network.csproj" />
+      <ProjectReference Include="..\DataAcess.Interfaces\DataAcess.Interfaces.csproj" />
+    </ItemGroup>
+
+</Project>
