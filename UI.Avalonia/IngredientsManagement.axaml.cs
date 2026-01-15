@@ -12,7 +12,8 @@ namespace UI.Avalonia;
 public partial class IngredientsManagement : Window
 {
     private readonly MealFacade _mealFacade;
-    private Meal _selectedMeal;
+    private Meal? _selectedMeal;
+    private Ingredient? _selectedIngredient;
 
     public IngredientsManagement(MealFacade mealFacade)
     {
@@ -41,8 +42,24 @@ public partial class IngredientsManagement : Window
     
     private void LoadIngredients(object? sender, RoutedEventArgs e)
     {
-        _selectedMeal = (Meal) LstMeals.SelectedItem!;
+        _selectedMeal = (Meal?) LstMeals.SelectedItem;
         // TODO Load the ingredients
         // _mealFacade.GetIngredients(_selectedMeal);
+    }
+
+    private void UpdateIngredient(object? sender, RoutedEventArgs e)
+    {
+        string name = TxtIngredientName.Text ?? string.Empty;
+        int quantity = int.Parse(TxtIngredientQuantity.Text ?? "0");
+        Unit unit = Enum.Parse<Unit>(CmbIngredientUnit.SelectedValue?.ToString() ?? string.Empty);
+        
+        if (_selectedIngredient == null)
+        {
+            // _mealFacade.AddIngredient(ingredientToAdd, _selectedMeal);
+        }
+        else
+        {
+            // _mealFacade.UpdateIngredient(_selectedIngredient, _selectedMeal, name, quantity, unit);
+        }
     }
 }
