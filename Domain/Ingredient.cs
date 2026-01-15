@@ -2,9 +2,9 @@
 
 public class Ingredient
 {
-    public string Name { get; }
-    public int Quantity { get; }
-    public Unit Unit { get; }
+    public string Name { get; set; }
+    public int Quantity { get; set; }
+    public Unit Unit { get; set; }
     
     public Ingredient(string name, int quantity, Unit unit)
     {

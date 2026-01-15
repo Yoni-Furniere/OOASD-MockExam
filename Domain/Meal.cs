@@ -28,4 +28,20 @@ public class Meal
     {
         _ingredients.Add(ingredientToAdd.Name, ingredientToAdd);
     }
+
+    public void UpdateIngredient(Ingredient selectedIngredient, string name, int quantity, Unit unit)
+    {
+        _ingredients.TryGetValue(selectedIngredient.Name, out Ingredient? ingr);
+        if (ingr == null) { throw new ArgumentException("Something went wrong!"); }
+        
+        if (selectedIngredient.Name != name)
+        {
+            _ingredients.Remove(selectedIngredient.Name);
+            AddIngredient(new Ingredient(name, quantity, unit));
+        }
+        
+        ingr.Quantity = quantity;
+        ingr.Unit = unit;
+
+    }
 }
