@@ -22,6 +22,7 @@ public partial class IngredientsManagement : Window
 
         LoadMeals(_mealFacade.GetMeals());
         LstMeals.SelectionChanged += LoadIngredients;
+        LstIngredients.SelectionChanged += LoadIngredientDetails;
     }
 
     private void LoadMeals(IList<Meal> meals)
@@ -46,6 +47,16 @@ public partial class IngredientsManagement : Window
         if (_selectedMeal == null) { return; }
         
         LstIngredients.ItemsSource = _selectedMeal.Ingredients;
+    }
+    
+    private void LoadIngredientDetails(object? sender, RoutedEventArgs e)
+    {
+        _selectedIngredient = (Ingredient?) LstIngredients.SelectedItem;
+        if (_selectedIngredient == null) { return; }
+
+        TxtIngredientName.Text = _selectedIngredient.Name;
+        TxtIngredientQuantity.Text = _selectedIngredient.Quantity.ToString();
+        // TODO Load unit
     }
 
     private void UpdateIngredient(object? sender, RoutedEventArgs e)
