@@ -2,6 +2,20 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UI.Avalonia", "UI.Avalonia\UI.Avalonia.csproj", "{98469909-BB69-429B-A546-C07F59B10BF0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{EED2FBC1-3EE8-4D11-88BF-C2DCE8C1F407}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAcess.Interfaces", "DataAcess.Interfaces\DataAcess.Interfaces.csproj", "{43455688-1155-429A-BBAD-509DCE61F107}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess.Network", "DataAccess.Network\DataAccess.Network.csproj", "{E0D7108B-29BE-4026-BEED-490C3440FF8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationFacade.MealServer", "ApplicationFacade.MealServer\ApplicationFacade.MealServer.csproj", "{5745A032-EF0A-403F-B1E7-229F63BB0A97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UI.TestCLI", "UI.TestCLI\UI.TestCLI.csproj", "{00BB2E8F-16B3-498F-89C1-E514077A8433}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationFacade.MealFacade", "ApplicationFacade.MealFacade\ApplicationFacade.MealFacade.csproj", "{9DBD73F1-4BBF-4485-8458-CA8CD82FEE22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess.SQLServer", "DataAccess.SQLServer\DataAccess.SQLServer.csproj", "{22010E10-EDF7-470C-BE2E-A67A83FB3398}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +26,33 @@ Global
 		{98469909-BB69-429B-A546-C07F59B10BF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{98469909-BB69-429B-A546-C07F59B10BF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{98469909-BB69-429B-A546-C07F59B10BF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EED2FBC1-3EE8-4D11-88BF-C2DCE8C1F407}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EED2FBC1-3EE8-4D11-88BF-C2DCE8C1F407}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EED2FBC1-3EE8-4D11-88BF-C2DCE8C1F407}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EED2FBC1-3EE8-4D11-88BF-C2DCE8C1F407}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43455688-1155-429A-BBAD-509DCE61F107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43455688-1155-429A-BBAD-509DCE61F107}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43455688-1155-429A-BBAD-509DCE61F107}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43455688-1155-429A-BBAD-509DCE61F107}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0D7108B-29BE-4026-BEED-490C3440FF8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0D7108B-29BE-4026-BEED-490C3440FF8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0D7108B-29BE-4026-BEED-490C3440FF8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0D7108B-29BE-4026-BEED-490C3440FF8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5745A032-EF0A-403F-B1E7-229F63BB0A97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5745A032-EF0A-403F-B1E7-229F63BB0A97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5745A032-EF0A-403F-B1E7-229F63BB0A97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5745A032-EF0A-403F-B1E7-229F63BB0A97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00BB2E8F-16B3-498F-89C1-E514077A8433}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00BB2E8F-16B3-498F-89C1-E514077A8433}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00BB2E8F-16B3-498F-89C1-E514077A8433}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00BB2E8F-16B3-498F-89C1-E514077A8433}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9DBD73F1-4BBF-4485-8458-CA8CD82FEE22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DBD73F1-4BBF-4485-8458-CA8CD82FEE22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DBD73F1-4BBF-4485-8458-CA8CD82FEE22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DBD73F1-4BBF-4485-8458-CA8CD82FEE22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22010E10-EDF7-470C-BE2E-A67A83FB3398}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22010E10-EDF7-470C-BE2E-A67A83FB3398}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22010E10-EDF7-470C-BE2E-A67A83FB3398}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22010E10-EDF7-470C-BE2E-A67A83FB3398}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

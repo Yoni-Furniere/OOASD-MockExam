@@ -23,7 +23,7 @@
         
         <!-- Left Side: Meals List and Filters -->
         <TextBlock Grid.Column="0" Grid.Row="0" Text="Meals" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
-        <ListBox Grid.Column="0" Grid.Row="1" >
+        <ListBox x:Name="LstMeals" Grid.Column="0" Grid.Row="1" >
             <ListBoxItem>Spaghetti cacio e pepe</ListBoxItem>
             <ListBoxItem>Lasagne alla bolognese</ListBoxItem>
             <ListBoxItem>Ravioli al burro e salvia</ListBoxItem>
