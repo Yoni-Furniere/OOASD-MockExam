@@ -9,4 +9,11 @@ public class MealFacade(IDaoRoot daoRoot)
     {
         return daoRoot.GetMealDao().GetMeals();
     }
+
+    public IList<Meal> GetMealsByName(string mealName)
+    {
+        return GetMeals()
+            .Where(meal => meal.Name.ToLower().Contains(mealName.ToLower()))
+            .ToList();
+    }
 }

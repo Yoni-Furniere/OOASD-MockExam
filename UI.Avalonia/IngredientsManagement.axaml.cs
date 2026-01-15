@@ -1,6 +1,9 @@
-﻿using ApplicationFacade.MealFacade;
+﻿using System;
+using System.Collections.Generic;
+using ApplicationFacade.MealFacade;
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
 using Domain;
 
@@ -14,11 +17,23 @@ public partial class IngredientsManagement : Window
     {
         InitializeComponent();
         _mealFacade = mealFacade;
-        
+
+        LoadMeals(_mealFacade.GetMeals());
+    }
+
+    private void LoadMeals(IList<Meal> meals)
+    {
         LstMeals.Items.Clear();
-        foreach (Meal meal in _mealFacade.GetMeals())
+        foreach (Meal meal in meals)
         {
             LstMeals.Items.Add(meal);
         }
+    }
+
+    private void FilterMealsByName(object? sender, RoutedEventArgs e)
+    {
+        string mealName = TxtMealName.Text ?? String.Empty;
+        IList<Meal> meals = _mealFacade.GetMealsByName(mealName);
+        LoadMeals(meals);
     }
 }
