@@ -28,4 +28,10 @@ public class MealFacade(IDaoRoot daoRoot)
         selectedMeal.AddIngredient(ingredientToAdd);
         daoRoot.GetIngredientDao().SaveIngredients(selectedMeal);
     }
+
+    public void UpdateIngredient(Ingredient selectedIngredient, Meal selectedMeal, string name, int quantity, Unit unit)
+    {
+        selectedMeal.UpdateIngredient(selectedIngredient, name, quantity, unit);
+        daoRoot.GetIngredientDao().SaveIngredients(selectedMeal);
+    }
 }

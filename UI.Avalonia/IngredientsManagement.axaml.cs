@@ -64,7 +64,7 @@ public partial class IngredientsManagement : Window
         }
         else
         {
-            // _mealFacade.UpdateIngredient(_selectedIngredient, _selectedMeal, name, quantity, unit);
+            _mealFacade.UpdateIngredient(_selectedIngredient, _selectedMeal, name, quantity, unit);
         }
     }
 }
