@@ -16,6 +16,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationFacade.MealFacad
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess.SQLServer", "DataAccess.SQLServer\DataAccess.SQLServer.csproj", "{22010E10-EDF7-470C-BE2E-A67A83FB3398}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess.File", "DataAccess.File\DataAccess.File.csproj", "{545A2F23-3679-4BC8-9F98-75B4C99C5B61}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -54,5 +56,9 @@ Global
 		{22010E10-EDF7-470C-BE2E-A67A83FB3398}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{22010E10-EDF7-470C-BE2E-A67A83FB3398}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{22010E10-EDF7-470C-BE2E-A67A83FB3398}.Release|Any CPU.Build.0 = Release|Any CPU
+		{545A2F23-3679-4BC8-9F98-75B4C99C5B61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{545A2F23-3679-4BC8-9F98-75B4C99C5B61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{545A2F23-3679-4BC8-9F98-75B4C99C5B61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{545A2F23-3679-4BC8-9F98-75B4C99C5B61}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

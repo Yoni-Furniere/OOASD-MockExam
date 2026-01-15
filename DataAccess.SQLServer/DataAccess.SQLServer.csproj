@@ -7,6 +7,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+      <ProjectReference Include="..\DataAccess.File\DataAccess.File.csproj" />
       <ProjectReference Include="..\DataAccess.Network\DataAccess.Network.csproj" />
       <ProjectReference Include="..\DataAcess.Interfaces\DataAcess.Interfaces.csproj" />
     </ItemGroup>
