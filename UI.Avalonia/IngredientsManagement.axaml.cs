@@ -49,13 +49,17 @@ public partial class IngredientsManagement : Window
 
     private void UpdateIngredient(object? sender, RoutedEventArgs e)
     {
+        if (_selectedMeal == null) { return; }
+        
         string name = TxtIngredientName.Text ?? string.Empty;
         int quantity = int.Parse(TxtIngredientQuantity.Text ?? "0");
-        Unit unit = Enum.Parse<Unit>(CmbIngredientUnit.SelectedValue?.ToString() ?? string.Empty);
+        Unit unit = Unit.L;
+        // TODO Enum.Parse<Unit>(CmbIngredientUnit.SelectedValue?.ToString() ?? string.Empty);
         
         if (_selectedIngredient == null)
         {
-            // _mealFacade.AddIngredient(ingredientToAdd, _selectedMeal);
+            Ingredient ingredientToAdd = new(name, quantity, unit);
+            _mealFacade.AddIngredient(ingredientToAdd, _selectedMeal);
         }
         else
         {
