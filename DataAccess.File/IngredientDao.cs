@@ -44,6 +44,9 @@ public class IngredientDao : IIngredientDao
     public IList<Ingredient> GetIngredients(Meal meal)
     {
         string filePath = Path.Combine(IngredientsDir, ToFileName(meal));
+        
+        if (!System.IO.File.Exists(filePath)) { return []; }
+        
         string[] lines = System.IO.File.ReadAllLines(filePath);
         return lines.Select(ParseIngredient).ToList();
     }

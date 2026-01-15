@@ -10,6 +10,14 @@ public class Meal
     {
         Name = name;
     }
+    
+    public Meal(string name, IList<Ingredient> ingredients) : this(name)
+    {
+        foreach (Ingredient ingredient in ingredients)
+        {
+            _ingredients.Add(ingredient.Name, ingredient);
+        }
+    }
 
     public override string ToString()
     {

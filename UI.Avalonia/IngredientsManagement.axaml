@@ -24,21 +24,6 @@
         <!-- Left Side: Meals List and Filters -->
         <TextBlock Grid.Column="0" Grid.Row="0" Text="Meals" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
         <ListBox x:Name="LstMeals" Grid.Column="0" Grid.Row="1" >
-            <ListBoxItem>Spaghetti cacio e pepe</ListBoxItem>
-            <ListBoxItem>Lasagne alla bolognese</ListBoxItem>
-            <ListBoxItem>Ravioli al burro e salvia</ListBoxItem>
-            <ListBoxItem>Penne arrabbiata</ListBoxItem>
-            <ListBoxItem>Tagliatelle al ragu</ListBoxItem>
-            <ListBoxItem>Fettuccine Alfredo</ListBoxItem>
-            <ListBoxItem>Tortellini panna e prosciutto</ListBoxItem>
-            <ListBoxItem>Gnocchi al pesto</ListBoxItem>
-            <ListBoxItem>Pappardelle ai funghi porcini</ListBoxItem>
-            <ListBoxItem>Orecchiette alle cime di rapa</ListBoxItem>
-            <ListBoxItem>Linguine alle vongole</ListBoxItem>
-            <ListBoxItem>Rigatoni alla carbonara</ListBoxItem>
-            <ListBoxItem>Fusilli al pomodoro e basilico</ListBoxItem>
-            <ListBoxItem>Troffie al pesto genovese</ListBoxItem>
-            <ListBoxItem>Conchiglie ai quattro formaggi</ListBoxItem>
         </ListBox>
         
         <TextBlock Grid.Column="0" Grid.Row="2" Text="Filter meals:" FontSize="13" FontWeight="Bold" Margin="0,0,0,10"/>
@@ -69,22 +54,7 @@
         
         <!-- Right Side: Ingredient Form -->
         <TextBlock Grid.Column="1" Grid.Row="0" Text="Ingredients" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
-        <ListBox Grid.Column="1" Grid.Row="1" >
-            <ListBoxItem>Aglio</ListBoxItem>
-            <ListBoxItem>Pepe nero</ListBoxItem>
-            <ListBoxItem>Olio d’oliva</ListBoxItem>
-            <ListBoxItem>Basilico</ListBoxItem>
-            <ListBoxItem>Pomodorini</ListBoxItem>
-            <ListBoxItem>Funghi porcini</ListBoxItem>
-            <ListBoxItem>Peperoncino</ListBoxItem>
-            <ListBoxItem>Cipolla</ListBoxItem>
-            <ListBoxItem>Panna</ListBoxItem>
-            <ListBoxItem>Prosciutto crudo</ListBoxItem>
-            <ListBoxItem>Spinaci</ListBoxItem>
-            <ListBoxItem>Carciofi</ListBoxItem>
-            <ListBoxItem>Zafferano</ListBoxItem>
-            <ListBoxItem>Pecorino</ListBoxItem>
-            <ListBoxItem>Pistacchi</ListBoxItem>
+        <ListBox x:Name="LstIngredients" Grid.Column="1" Grid.Row="1" >
         </ListBox>
         <TextBlock Grid.Column="1" Grid.Row="2" Text="Change ingredients:" FontSize="13" FontWeight="Bold" Margin="0,0,0,10"/>
 

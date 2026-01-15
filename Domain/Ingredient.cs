@@ -12,4 +12,9 @@ public class Ingredient
         Quantity = quantity;
         Unit = unit;
     }
+
+    public override string ToString()
+    {
+        return Name + " " + Quantity + " " + Unit;
+    }
 }

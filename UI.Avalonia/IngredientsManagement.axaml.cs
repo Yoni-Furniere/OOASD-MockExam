@@ -43,8 +43,9 @@ public partial class IngredientsManagement : Window
     private void LoadIngredients(object? sender, RoutedEventArgs e)
     {
         _selectedMeal = (Meal?) LstMeals.SelectedItem;
-        // TODO Load the ingredients
-        // _mealFacade.GetIngredients(_selectedMeal);
+        if (_selectedMeal == null) { return; }
+        
+        LstIngredients.ItemsSource = _selectedMeal.Ingredients;
     }
 
     private void UpdateIngredient(object? sender, RoutedEventArgs e)
